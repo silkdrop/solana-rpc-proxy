@@ -1,0 +1,15 @@
+node_modules
+dist
+esm
+demo
+.yalc
+*.log
+*.tgz
+.env
+.next
+.DS_Store
+.idea
+examples/**/yarn.lock
+package-lock.json
+yarn.lock
+yalc.lock
